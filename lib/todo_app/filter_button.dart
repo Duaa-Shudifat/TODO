@@ -20,9 +20,7 @@ class FilterButton extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     bool active = selectedFilter == filter;
-    Color bg = active
-        ? Colors.blue
-        : (isDark ? Colors.grey[800]! : Colors.grey[200]!);
+    Color bg = active ? Colors.blue : (isDark ? Colors.grey[800]! : Colors.grey[200]!);
     Color txt = active ? Colors.white : (isDark ? Colors.white70 : Colors.black54);
 
     return Expanded(
